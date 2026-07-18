@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "originalSize": [
+    1536,
+    1872
+  ],
+  "comparedRegionSize": [
+    1536,
+    1872
+  ],
+  "excludedV2NeutralAnchorCell": {
+    "row": 0,
+    "column": 6
+  },
+  "alphaIdenticalOutsideNeutralAnchor": true,
+  "visibleGeometryIdenticalOutsideNeutralAnchor": true,
+  "changedAlphaPixelsOutsideNeutralAnchor": 0,
+  "changedRgbPixelsOutsideNeutralAnchor": 75583,
+  "changedRgbOpaquePixelsOutsideNeutralAnchor": 0,
+  "note": "All existing v1 animation frames remain in their original cells without redraw, resampling, frame-order changes, or alpha/geometry changes. Row 0 column 6 is the newly required v2 neutral anchor. Other RGB-only differences are limited to the single required final chroma-edge cleanup pass."
+}
